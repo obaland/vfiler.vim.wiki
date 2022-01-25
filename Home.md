@@ -1,1 +1,3 @@
-Welcome to the vfiler.vim wiki!
+## [Configurations](https://github.com/obaland/vfiler.vim/wiki/configurations)
+
+* [Column](https://github.com/obaland/vfiler.vim/wiki/configurations#column)
