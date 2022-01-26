@@ -86,6 +86,6 @@ The options are:
 | ---- | ---- | ---- | ---- | ---- |
 | auto_cd | Change the working directory while navigating with vfiler. | boolean | false | -auto-cd |
 
-## Column
+## Column configuration
 vfiler.vim supports several columns.  
 You can change each column to show or hide, and also change the display order.
