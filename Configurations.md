@@ -122,6 +122,6 @@ You can change each column to show or hide, and also change the display order.
 List the column names separated by commas.<br>
 The display order is from the left side of the description.
 
-### Column types
+### Types
 
 ### Example
