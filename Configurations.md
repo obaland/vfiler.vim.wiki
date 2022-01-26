@@ -90,6 +90,11 @@ The options are:
 | git.enabled | Handles Git information. | boolean | true | -git-enabled |
 | git.ignored | Include Git ignored files. | boolean | true | -git-ignored |
 | git.untracked | Include Git untracked files. | boolean | true | -git-untracked |
+| header | Display the header line. | boolean | true | -header |
+| keep | Keep the vfiler window with the open action. | boolean | false | -keep |
+| listed | Display the vfiler buffer in the buffer list. | boolean | true | -listed |
+| name | Specifies a buffer name. NOTE: Buffer name must contain spaces. | name | "" | -name={buffer-name} |
+| new | Create new vfiler buffer. | boolean | false | -new |
 
 ## Column configuration
 vfiler.vim supports several columns.  
