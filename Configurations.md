@@ -55,6 +55,27 @@ require('vfiler/config').setup {
 | `height` | Set the height of the window.<br>It is a valid value when the window is splitted by the `layout` option etc. | numeric | 0 | -height={window-height} |
 | `width` | Set the width of the window.<br>It is a valid value when the window is splitted by the `layout` option etc. | numeric | 0 | -width={window-width} |
 
+## Mappings
+vfiler also gives you the flexibility to customize your keymap.
+
+### Change keymaps
+If you don't like the default keymap, you can specify any key and the action for it in the mappings table.<br>
+If there is no default keymap, it will be added.
+
+### Unmap
+You can remove the extra keymap.
+```lua
+-- Specify the key string you want to unmap. (e.g. '<CR>', 'h')
+require'vfiler/config'.unmap(key)
+```
+
+### Clear keymaps
+If you want to reassign the default keymap, you can delete all the default keymaps.
+```lua
+require'vfiler/config'.clear_mappings()
+```
+> However, please call the function before specifying the keymap.
+
 ## Column configuration
 vfiler.vim supports several columns.  
 You can change each column to show or hide, and also change the display order.
