@@ -2,12 +2,24 @@
 As a basis for configuration, you need to run `require'vfiler/config'.setup()` in your personal settings.<br>
 There are two main types of configurations, `options` and `mappings`.
 
-### `options` table
-Sets the behavior of vfiler.
+### vfiler setup structure
+``` lua
+local action = require('vfiler/action')
+require('vfiler/config').setup {
+  options = {
+    -- Default configuration for vfiler goes here:
+    -- option_key = value,
+  },
+  
+  mappings = {
+    -- Associate the action with the key mapping.
+    -- Set the key string and action as a key-value pair.
 
-### `mappings` table
-Associate the action with the key mapping.<br>
-Set the key string and action as a key-value pair.
+    -- map actions.change_to_parent to <C-h> (default: <BS>)
+    ['<C-h>'] = action.change_to_parent
+  },
+}
+```
 
 ## Options
 | Name | Description | Type | Default | Command option format |
