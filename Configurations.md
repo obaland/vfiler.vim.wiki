@@ -85,6 +85,11 @@ The options are:
 | Name | Description | Type | Default | Command option format |
 | ---- | ---- | ---- | ---- | ---- |
 | auto_cd | Change the working directory while navigating with vfiler. | boolean | false | -auto-cd |
+| auto_resize | Enabled, it will automatically resize to the size specified by `width` and `height` options. | boolean | false | -auto-resize |
+| columns | Specify the vfiler columns. see [Column configuration](#column-configuration) | string | "indent,icon,name,mode,size,time" | -columns={column1,column2,...} |
+| git.enabled | Handles Git information. | boolean | true | -git-enabled |
+| git.ignored | Include Git ignored files. | boolean | true | -git-ignored |
+| git.untracked | Include Git untracked files. | boolean | true | -git-untracked |
 
 ## Column configuration
 vfiler.vim supports several columns.  
