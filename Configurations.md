@@ -1,6 +1,14 @@
 ## Introduction
-As a basis for configuration, you need to run `require'vfiler/config'.setup()` in your personal settings.  
-Configurations consist of `options` to customize behavior and information, and `mappings` to customize keymaps.
+As a basis for configuration, you need to run `require'vfiler/config'.setup()` in your personal settings.<br>
+There are two main types of configurations, `options` and `mappings`.
+
+### `options` table
+Sets the behavior of vfiler.
+
+### `mappings` table
+Associate the action with the key mapping.<br>
+Set the key string and action as a key-value pair.
+
 ```lua
 -- following options are the default
 require'vfiler/config'.setup {
@@ -122,6 +130,31 @@ You can change each column to show or hide, and also change the display order.
 List the column names separated by commas.<br>
 The display order is from the left side of the description.
 
-### Types
+### Column types
+| Name | Description |
+| ---- | ---- |
+| `name` | File name. |
+| `indent` | Tree indentaion. |
+| `icon` | Icon such as directory, and marks. |
+| `mode` | File mode. |
+| `size` | File size. |
+| `time` | File modified time. |
+| `type` | File type. |
+| `git` | Git status. |
+| `space` | Space column for padding. |
 
 ### Example
+#### Default
+`columns = 'indent,icon,name,mode,size,time'`
+
+![column-configurations-default](https://github.com/obaland/contents/blob/main/vfiler.vim/image-configurations-column-default.png?raw=true)
+
+#### Reduce the columns
+`columns = 'indent,name,size'`
+
+![column-configurations-reduce](https://github.com/obaland/contents/blob/main/vfiler.vim/image-configurations-column-reduce.png?raw=true)
+
+#### Change the order
+`columns = 'indent,icon,name,time,mode,size'`
+
+![column-configurations-order](https://github.com/obaland/contents/blob/main/vfiler.vim/image-configurations-column-order.png?raw=true)
