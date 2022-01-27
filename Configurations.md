@@ -141,6 +141,22 @@ vfiler also gives you the flexibility to customize your keymap.
 ### Change keymaps
 If you don't like the default keymap, you can specify any key and the action for it in the mappings table.<br>
 If there is no default keymap, it will be added.
+```lua
+local action = require('vfiler/action')
+require('vfiler/config').setup {
+  options = {
+    -- Default configuration for vfiler goes here:
+  },
+  
+  mappings = {
+    -- Associate the action with the key mapping.
+    -- Set the key string and action as a key-value pair.
+    ['<C-h>'] = action.change_to_parent,
+    ['<C-l>'] = action.open_tree,
+    ['<C-c>'] = action.open_by_choose,
+  },
+}
+```
 
 ### Unmap
 You can remove the extra keymap.
