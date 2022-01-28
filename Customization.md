@@ -172,7 +172,7 @@ require'vfiler/config'.clear_mappings()
 ```
 > However, please call the function before specifying the keymap.
 
-## Column configuration
+## Column customization
 vfiler.vim supports several columns.  
 You can change each column to show or hide, and also change the display order.
 
