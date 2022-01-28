@@ -11,7 +11,7 @@ Command options are in the form starting with `-`.<br>
 For flag options, prefixing them with `-no-{option-name}` disables the option.
 > If you use both `{option-name}` and `-no-{option-name}` in the same vfiler buffer, it is undefined.
 
-Please see the [Configurations - Options](https://github.com/obaland/vfiler.vim/wiki/configurations#options) for details.
+Please see the [Customization - Options](https://github.com/obaland/vfiler.vim/wiki/customization#options) for details.
 
 #### Examples
     :VFiler -auto-cd -auto-resize -keep -layout=left -name=explorer -width=30 columns=indent,icon,name
@@ -42,7 +42,7 @@ Here `path` is any directory path string. If omitted or an empty string, it will
 The `configs` is a configuration table with the same configuration as `require'vfiler/config'.setup()`. If you omit `configs`, the default settings will be applied. <br>
 It is possible to change the behavior according to the situation by specifying it when you want to start with a setting different from the default setting.
 
-See [Configurations](https://github.com/obaland/vfiler.vim/wiki/configurations) for details on the configurations.
+See [Customization](https://github.com/obaland/vfiler.vim/wiki/customization) for details on the customization.
 
 ### Example
 ```lua
