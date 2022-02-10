@@ -116,7 +116,7 @@ require'vfiler/config'.setup {
 | ---- | ---- | ---- | ---- | ---- |
 | `auto_cd` | Change the working directory while navigating with vfiler. | boolean | false | -auto-cd |
 | `auto_resize` | Enabled, it will automatically resize to the size specified by `width` and `height` options. | boolean | false | -auto-resize |
-| `columns` | Specify the vfiler columns. see [Column customization](#column-customization) | string | "indent,icon,name,mode,size,time" | -columns={column1,column2,...} |
+| `columns` | Specify the vfiler columns. see [Column customization](#column-customization) | string | `indent,icon,name,mode,size,time` | -columns={column1,column2,...} |
 | `git.enabled` | Handles Git information. | boolean | true | -git-enabled |
 | `git.ignored` | Include Git ignored files. | boolean | true | -git-ignored |
 | `git.untracked` | Include Git untracked files. | boolean | true | -git-untracked |
@@ -125,25 +125,30 @@ require'vfiler/config'.setup {
 | `listed` | Display the vfiler buffer in the buffer list. | boolean | true | -listed |
 | `name` | Specifies a buffer name. NOTE: Buffer name must contain spaces. | string | "" | -name={buffer-name} |
 | `new` | Create new vfiler buffer. | boolean | false | -new |
-| `preview.layout` | Specify the layout of the preview window. | string | "floating" | -preview-layout={type} |
-|| "left" :    Split to the left. ||||
-|| "right":    Split to the right. ||||
-|| "top":      Split to the top. ||||
-|| "bottom":   Split to the bottom. ||||
-|| "floating": Floating window. ||||
-| `preview.height` | The window height of the buffer whose layout is "top", "bottom", "floating".<br> If you specify "0", the height will be calculated automatically. | numeric | 0 | -preview-height={window-height} |
-| `preview.width` | The window width of the buffer whose layout is "left", "right", "floating".<br> If you specify "0", the width will be calculated automatically. | numeric | 0 | -preview-width={window-width} |
+| `preview.layout` | Specify the layout of the preview window. | string | `floating` | -preview-layout={type} |
+|| `left`: Split to the left. ||||
+|| `right`: Split to the right. ||||
+|| `top`: Split to the top. ||||
+|| `bottom`: Split to the bottom. ||||
+|| `floating`: Floating window. ||||
+| `preview.height` | The window height of the buffer whose layout is `top`, `bottom`, `floating`.<br> If you specify `0`, the height will be calculated automatically. | number | 0 | -preview-height={window-height} |
+| `preview.width` | The window width of the buffer whose layout is `left`, `right`, `floating`.<br> If you specify `0`, the width will be calculated automatically. | number | 0 | -preview-width={window-width} |
 | `show_hidden_files` | If enabled, Make hidden files visible by default. | boolean | false | -show-hidden-files |
-| `stausline` | If enabled, Display the information on the statusline. | boolean | true | -stausline |
-| `layout` | Specify the layout of the window. | string | "none" | -layout={type} |
-|| "left":   Split to the left. ||||
-|| "right":  Split to the right. ||||
-|| "top":    Split to the top. ||||
-|| "bottom": Split to the bottom. ||||
-|| "tab":    Create the new tabpage ||||
-|| "none":   No split ||||
-| `height` | Set the height of the window.<br>It is a valid value when the window is splitted by the `layout` option etc. | numeric | 0 | -height={window-height} |
-| `width` | Set the width of the window.<br>It is a valid value when the window is splitted by the `layout` option etc. | numeric | 0 | -width={window-width} |
+| `layout` | Specify the layout of the window. | string | `none` | -layout={type} |
+|| `left`: Split to the left. ||||
+|| `right`: Split to the right. ||||
+|| `top`: Split to the top. ||||
+|| `bottom`: Split to the bottom. ||||
+|| `tab`: Create the new tabpage ||||
+|| `floating`: Floating window. ||||
+|| `none`: No split or floating ||||
+| `height` | Set the height of the window.<br>It is a valid value when the window is splitted or floating by the `layout` option etc. | number | 0 | -height={window-height} |
+| `width` | Set the width of the window.<br>It is a valid value when the window is splitted or floating by the `layout` option etc. | number | 0 | -width={window-width} |
+| `row` | Set the row position to display the floating window.<br>If `0`, it will be set automatically according to the current window size.<br>Note: This option is valid only when the `layout` option is `floating`. | number | 0 | -row={window-row} |
+| `col` | Set the column position to display the floating window.<br>If `0`, it will be set automatically according to the current window size.<br>Note: This option is valid only when the `layout` option is `floating`. | number | 0 | -col={window-column} |
+| `blend` | Enables pseudo-transparency for a floating window.<br>Valid values are in the range of 0 for fully opaque window (disabled) to 100 for fully transparent background.<br>Values between 0-30 are typically most useful.<br>Note: This option is valid only when the `layout` option is `floating`. | number | 0 | -blend={value} |
+| border | Style of window border.<br>Note: This option is valid only when the `layout` option is `floating`. | string | `rounded` | -border={type} |
+| zindex | Stacking order.<br>floats with higher `zindex` go on top on floats with lower indices. Must be larger than zero.<br>Note: This option is valid only when the `layout` option is `floating`. | number | 200 | -zindex={value} |
 
 ## Mappings
 vfiler also gives you the flexibility to customize your keymap.
