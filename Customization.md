@@ -35,12 +35,16 @@ require'vfiler/config'.setup {
     name = '',
     show_hidden_files = false,
     sort = 'name',
-    statusline = true,
     layout = 'none',
     width = 90,
     height = 30,
     new = false,
     quit = true,
+    row = 0,
+    col = 0,
+    blend = 0,
+    border = 'rounded',
+    zindex = 200,
     git = {
       enabled = true,
       ignored = true,
@@ -61,8 +65,14 @@ require'vfiler/config'.setup {
     ['<C-r>'] = action.sync_with_current_filer,
     ['<C-s>'] = action.toggle_sort,
     ['<CR>'] = action.open,
-    ['<S-Space>'] = action.toggle_select_up,
-    ['<Space>'] = action.toggle_select_down,
+    ['<S-Space>'] = function(vfiler, context, view)
+      action.toggle_select(vfiler, context, view)
+      action.move_cursor_up(vfiler, context, view)
+    end,
+    ['<Space>'] = function(vfiler, context, view)
+      action.toggle_select(vfiler, context, view)
+      action.move_cursor_down(vfiler, context, view)
+    end,
     ['<Tab>'] = action.switch_to_filer,
     ['~'] = action.jump_to_home,
     ['*'] = action.toggle_select_all,
